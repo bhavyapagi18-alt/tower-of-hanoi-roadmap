@@ -10,9 +10,9 @@ An academic research suite, interactive visualizer, and rigorous algorithmic eng
 Tower_of_Hanoi_Roadmap/
 │
 ├── hanoi_core.py            # Pure mathematical engine & solvers (annotated with theorem names)
-├── app.py                   # Streamlit web studio (7 interactive tabs with modern dark-glass UI)
+├── app.py                # Streamlit app with six interactive sections
 ├── tests.py                 # Rigorous unit tests verifying all 10 theorems & invariants
-├── presentation_slides.md   # Complete 12-slide viva presentation deck & script
+├── hanoi_component.py    # Interactive board and controls
 └── README.md                # Comprehensive documentation, execution steps, and math roadmap
 ```
 
@@ -62,12 +62,12 @@ Open your browser to `http://localhost:8501` (or whichever port Streamlit assign
 | **Tier 2 (Should-Have)** | 7 | Binary/Gray code link: Disk moved is LSB $(k \ \& \ -k)$ with live binary register | `hanoi_core.py`, Tab 1 | ✅ **Complete** |
 | | 8 | Sierpiński-style state graph with highlighted shortest path & degree analysis | `app.py` Tab 3 | ✅ **Complete** |
 | | 9 | Moves-per-disk verification table: Disk $i$ moves $2^{n-i}$ times | `hanoi_core.py`, Tab 5 | ✅ **Complete** |
-| | 10 | Interactive Play Mode: manual moves, rule legality checks, move efficiency counter | `app.py` Tab 2 | ✅ **Complete** |
+| | 10 | Interactive Play Mode: manual moves, rule legality checks, move counter | `app.py` Tab 2 | ✅ **Complete** |
 | | 11 | Alternative Doubling Proof: $T(n) + 1 = 2(T(n-1) + 1)$, geometric doubling | `app.py` Tab 4 | ✅ **Complete** |
 | **Tier 3 (Stretch)** | 12 | Iterative 2-rule automaton solution verified against recursive moves | `hanoi_core.py`, `tests.py` | ✅ **Complete** |
 | | 13 | Solve from any arbitrary legal configuration using BFS | `hanoi_core.py`, Tab 3 | ✅ **Complete** |
 | | 14 | Move log export to CSV format (`step, disk, from, to, binary, gray`) | `app.py` Tab 1 | ✅ **Complete** |
-| | 15 | Speed slider, undo/redo move history | `app.py` Tabs 1 & 2 | ✅ **Complete** |
+| | 15 | Speed slider, undo and reset controls | `app.py` Tabs 1 & 2 | ✅ **Complete** |
 | | 16 | Empirical complexity panel: $O(2^n)$ time, live benchmark for $n = 1..20$ | `app.py` Tab 5 | ✅ **Complete** |
 | | 17 | 4-peg Reve's puzzle (Frame-Stewart algorithm, BFS minimums 1, 3, 5, 9, 13, 17) | `hanoi_core.py`, Tab 6 | ✅ **Complete** |
 | | 18 | Cyclic Hanoi (clockwise-only moves $A \to B \to C \to A$) and recurrence | `hanoi_core.py`, Tab 6 | ✅ **Complete** |
